@@ -37,7 +37,7 @@ SUMB can also be installed and auto-updated via [Installomator](https://github.c
 To learn more about SUMB features, make sure to take a look at the [wiki](https://github.com/jeremy4971/sumb_public/wiki).
 
 * [Managed Configuration](https://github.com/jeremy4971/sumb_public/wiki#managed-settings-with-a-configuration-profile)
-* [Uninstall Script](https://github.com/jeremy4971/sumb_public/wiki#uninstall-sumb)
+* [Jamf Assets](https://github.com/jeremy4971/sumb_public/wiki#jamf-assets)
 * [Frequently Asked Questions](https://github.com/jeremy4971/sumb_public/wiki/Frequently-Asked-Questions)
 
 
