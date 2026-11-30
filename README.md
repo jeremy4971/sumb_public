@@ -28,8 +28,10 @@ Designed for Declarative Device Management (DDM), SUMB gives IT admins complete 
 
 ### Manual installation
 [Download](https://github.com/jeremy4971/sumb_public/releases) and install the .pkg, no configuration needed. Once a scheduled DDM update is deployed from your MDM, the menu bar icon will display the time remaining.
-> Requires macOS 15.0 or later. Apple Silicon or Intel.
 
+### Installomator
+SUMB can also be installed and auto-updated via [Installomator](https://github.com/jeremy4971/sumb_public/wiki#installomator--auto-update
+) using the label `sumb`.
 
 ## Documentation
 To learn more about SUMB features, make sure to take a look at the [wiki](https://github.com/jeremy4971/sumb_public/wiki).
