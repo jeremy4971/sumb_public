@@ -48,3 +48,6 @@ If you are looking for similar tools, here are several other projects worth chec
 * [SupportApp](https://github.com/root3nl/supportapp) : macOS menu bar app for organizations.
 * [DDM OS Reminder](https://github.com/dan-snelson/DDM-OS-Reminder) : Pop-up reminders via swiftDialog.
 * [DDM Update Companion](https://github.com/ecubrooks/DDM-Update-Companion) : Upper-right corner reminder.
+
+## Maintenance
+Going forward, my work on SUMB will mainly focus on keeping the app running smoothly, improving stability, and refining current features. I still add new things from my own wishlist from time to time, and I’m open to user suggestions, though I have to be quite selective. I can only take on new feature requests if they are a great fit for the app, useful to most users, technically doable without cluttering the UI, and fit within my spare time.
