@@ -1,7 +1,7 @@
-<img width="1672" alt="sumb-banner-v2 1" src="https://github.com/user-attachments/assets/5554c616-4605-4e37-9c3f-d8c42afe6404" />
+<img width="1200" alt="sumb-banner-v3" src="https://github.com/user-attachments/assets/465ff394-f42c-41b0-9b58-be9a692d9348" />
 
 ## SUMB · Software Update Menu Bar
-[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/jeremy4971/sumb_public/total?color=978A89)](https://github.com/jeremy4971/sumb_public/releases) [![Github](https://img.shields.io/badge/mdm-compatible-A79C9B)](https://github.com/jeremy4971/sumb_public/wiki) [![Github](https://img.shields.io/badge/languages-%20fully%20customizable-758498)](https://github.com/jeremy4971/sumb_public/wiki) [![Github](https://img.shields.io/badge/security-signed_--_notarized-8796A8)](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices) [![Github](https://img.shields.io/badge/codeql_--_fable-passing-5E707F)](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices)
+[![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/jeremy4971/sumb_public/total?color=23232E)](https://github.com/jeremy4971/sumb_public/releases) [![Github](https://img.shields.io/badge/mdm-compatible-343347)](https://github.com/jeremy4971/sumb_public/wiki) [![Github](https://img.shields.io/badge/languages-%20localizable-4A4867)](https://github.com/jeremy4971/sumb_public/wiki) [![Github](https://img.shields.io/badge/security-signed_--_notarized-555978)](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices) [![Github](https://img.shields.io/badge/codeql-passing-62648A)](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices)
 
 
 Designed for Declarative Device Management (DDM), SUMB gives IT admins complete control over macOS update reminders. Mix any combination of menu bar countdowns, native notifications, dock icon badges, and scheduled popups to suit your organization. By keeping users informed without getting in the way, SUMB lets employees plan reboots on their own terms.
@@ -37,7 +37,7 @@ SUMB can also be installed and auto-updated via [Installomator](https://github.c
 To learn more about SUMB features, make sure to take a look at the [wiki](https://github.com/jeremy4971/sumb_public/wiki).
 
 * [Managed Configuration](https://github.com/jeremy4971/sumb_public/wiki#managed-settings-with-a-configuration-profile)
-* [Uninstall Script](https://github.com/jeremy4971/sumb_public/wiki#uninstall-sumb)
+* [Jamf Assets](https://github.com/jeremy4971/sumb_public/wiki#jamf-assets)
 * [Frequently Asked Questions](https://github.com/jeremy4971/sumb_public/wiki/Frequently-Asked-Questions)
 
 
@@ -48,3 +48,6 @@ If you are looking for similar tools, here are several other projects worth chec
 * [SupportApp](https://github.com/root3nl/supportapp) : macOS menu bar app for organizations.
 * [DDM OS Reminder](https://github.com/dan-snelson/DDM-OS-Reminder) : Pop-up reminders via swiftDialog.
 * [DDM Update Companion](https://github.com/ecubrooks/DDM-Update-Companion) : Upper-right corner reminder.
+
+## Maintenance
+Going forward, my work on SUMB will mainly focus on keeping the app running smoothly, improving stability, and refining current features. I still add new things from my own wishlist from time to time, and I’m open to user suggestions, though I have to be quite selective. I can only take on new feature requests if they are a great fit for the app, useful to most users, technically doable without cluttering the UI, and fit within my spare time.
