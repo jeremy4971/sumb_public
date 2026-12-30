@@ -1,7 +1,7 @@
 ## Security practices
 
-
 * Hardened Runtime is enabled.
+* No root privileges required: SUMB runs entirely under the context of the active user.
 * There are zero third-party dependencies.
 * The .pkg and the .app are notarized by Apple and signed with the following developer ID : `73MS2PM6D7`
 * The source code is scanned with CodeQL and Claude to detect vulnerabilities and bad security patterns.
@@ -25,7 +25,6 @@ SUMB installer requires admin privileges to :
 * Install the LaunchAgent in `/Library/LaunchAgents/` needed to keep the app alive, even if the end-user tries to close it.
 
 In addition, SUMB : 
-* Does not run privileged commands.
 * Does not ask for an online account.
 * Does not display ads.
 * Does not collect or send any data.
